@@ -1,0 +1,18 @@
+.container.--main-menu {
+  .items {
+    display: grid;
+    grid-template-columns: 3fr 3fr 3fr;
+    gap: 15px;
+
+    .item {
+      cursor: pointer;
+      padding: 15px 20px;
+      background-color: lightgrey;
+
+      .item-name {
+        font-size: 1.5em;
+        font-weight: bold;
+      }
+    }
+  }
+}
