@@ -1,8 +1,12 @@
-.main-actions{
-  padding: 20px 0;
+.container.--app {
+  height: 100vh;
 
-  button {
-    min-width: 100px;
-    height: 50px;
+  .main-actions {
+    padding: 20px 0;
+
+    button {
+      min-width: 100px;
+      height: 50px;
+    }
   }
 }

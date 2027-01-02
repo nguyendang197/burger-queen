@@ -1,5 +1,5 @@
-import { Route, Routes, useLocation, useNavigate } from "react-router";
 import "./App.scss";
+import { Route, Routes, useLocation, useNavigate } from "react-router";
 import { Home } from "./features/home/home";
 import { MainMenu } from "./features/main-menu/main-menu";
 import { DishDetails } from "./features/dish-details/dish-details";
@@ -16,7 +16,7 @@ function App() {
   };
 
   return (
-    <>
+    <div className="container --app">
       {location.pathname !== "/" && (
         <div className="main-actions">
           <button onClick={goBack}>{"<"} Back</button>
@@ -27,7 +27,7 @@ function App() {
         <Route path="/main-menu" element={<MainMenu />} />
         <Route path="/dish-details" element={<DishDetails />} />
       </Routes>
-    </>
+    </div>
   );
 }
 
