@@ -1,3 +1,4 @@
+import "./home.scss";
 import { useNavigate } from "react-router";
 
 const Home = () => {
