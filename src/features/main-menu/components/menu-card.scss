@@ -1,0 +1,19 @@
+.item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  .info {
+    .price {
+      font-size: 1.5em;
+      color: green;
+    }
+  }
+
+  .actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+  }
+}

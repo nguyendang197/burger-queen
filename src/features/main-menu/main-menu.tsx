@@ -1,4 +1,5 @@
 import { MOCK_MAIN_MENU_ITEMS } from "../../common/mock/main-menu";
+import { MenuCard } from "./components/menu-card";
 
 const MainMenu = () => {
   const items = MOCK_MAIN_MENU_ITEMS;
@@ -10,11 +11,7 @@ const MainMenu = () => {
           const { id, name, description, price } = item;
 
           return (
-            <div key={id} className="item">
-              <div className="item-name">{name}</div>
-              <div>{description}</div>
-              <div>${price}</div>
-            </div>
+            <MenuCard key={id} properties={{ name, description, price }} />
           );
         })}
       </div>
