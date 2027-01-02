@@ -18,7 +18,7 @@ function App() {
   return (
     <>
       {location.pathname !== "/" && (
-        <div>
+        <div className="main-actions">
           <button onClick={goBack}>{"<"} Back</button>
         </div>
       )}
